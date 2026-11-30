@@ -34,20 +34,17 @@ I'm exploring cybersecurity, low-level programming, Linux, and the mechanics beh
 
 | | |
 |:--|:--|
-| `FOCUS` | Cybersecurity & system internals |
-| `LANGUAGE` | C · Python |
+| `FOCUS` | Software Dev & system internals |
+| `LANGUAGE` | C · Python . HTML . CSS . Java |
 | `ENVIRONMENT` | Linux |
-| `EXPLORING` | Cryptography · Networking · Digital Forensics |
+| `EXPLORING` | Cryptography · Networking · Digital Forensics . Reverse Engineering |
 | `WORKFLOW` | Terminal-first, curiosity-driven |
 
 ---
 
 03   /   things in progress
-[01]  strengthening the fundamentals of C
-[02]  getting comfortable with Linux internals
-[03]  exploring cybersecurity & CTF challenges
-[04]  learning how cryptographic systems work
-[05]  turning experiments into documented projects
+[01]  turning experiments into documented projects
+
 
 <div align="center">
 
