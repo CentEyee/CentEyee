@@ -1,77 +1,60 @@
- <div align="center">
 
-# `CENT EYE`
+<div align="center">
 
-### SOFTWARE · SYSTEMS · SECURITY
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:09090b,45:171329,100:4c1d95&text=CentEye&fontColor=e9ddff&fontSize=65&fontAlignY=45&desc=observe%20%2F%20analyze%20%2F%20understand&descSize=14&descAlignY=68&animation=fadeIn" width="100%" />
 
-**Understand the system. Question the implementation.**
+<br/>
 
-[GitHub](https://github.com/CentEyee)
+`CYBERSECURITY` &nbsp; · &nbsp; `SYSTEMS` &nbsp; · &nbsp; `CURIOSITY`
+
+*Some things are better understood beneath the surface.*
 
 </div>
 
 ---
 
-## `01 / PROFILE`
+### `01` &nbsp; / &nbsp; a little about me
 
-I'm interested in understanding how software works beneath the surface — from low-level systems and binary execution to application development and security.
+```text
+┌──[ CentEye@github ]
+└─$ whoami
 
-My work and learning interests revolve around reverse engineering, systems programming, cybersecurity, and building practical tools.
+    student exploring the digital world.
+    fascinated by systems, security, and the
+    small details most people overlook.
 
-## `02 / ENGINEERING DOMAINS`
+    learning by building.
+    understanding by breaking things safely.
+    improving with every commit.
+```
 
-| DOMAIN | AREAS OF INTEREST |
+I'm exploring cybersecurity, low-level programming, Linux, and the mechanics behind the systems we use every day. I like figuring out *why* something works, not just getting it to work.
+---
+### `02` &nbsp; / &nbsp; current coordinates
+
+| | |
 |:--|:--|
-| **Reverse Engineering** | Binary analysis · Disassembly · Program behaviour |
-| **Systems & Linux** | Linux internals · System administration · System programming |
-| **Cybersecurity** | Security analysis · Network fundamentals · Application security |
-| **Cryptography** | Classical cryptography · Modern cryptographic systems |
-| **AI / ML** | AI-assisted development · Applied machine learning |
-| **Software Development** | Backend logic · Web technologies · Automation |
-
-## `03 / SELECTED PROJECTS`
-
-### `POLYGLOT` — Repository-Level Code Translation
-
-An AI-assisted project exploring the conversion of entire C codebases into Rust, with a focus on automating the refactoring process.
-
-`C` · `Rust` · `AI`
-
-### `SYSDETECTIVE` — Linux System Diagnostics
-
-A Linux-focused project for exploring hardware information, system telemetry, and performance diagnostics.
-
-`Linux` · `Python` · `Systems`
-
-### `BINTRIAGE` — Binary Analysis
-
-A project focused on inspecting and triaging executable binaries, with an emphasis on understanding binary structure and identifying useful analysis information.
-
-`Reverse Engineering` · `Binary Analysis`
-
-## `04 / TECHNICAL STACK`
-
-**Languages**
-
-`C` `Python` `Java` `Rust` `Bash` `HTML` `CSS`
-
-**Tools & Environment**
-
-`Linux` `Ghidra` `GDB` `IDA Free` `Wireshark` `Burp Suite` `Git` `Docker`
-
-## `05 / CURRENT DIRECTION`
-
-- Exploring reverse engineering and binary analysis.
-- Building a stronger foundation in Linux and computer systems.
-- Developing practical tools through programming.
-- Learning how software behaves, fails, and can be secured.
+| `FOCUS` | Cybersecurity & system internals |
+| `LANGUAGE` | C · Python |
+| `ENVIRONMENT` | Linux |
+| `EXPLORING` | Cryptography · Networking · Digital Forensics |
+| `WORKFLOW` | Terminal-first, curiosity-driven |
 
 ---
 
+03   /   things in progress
+[01]  strengthening the fundamentals of C
+[02]  getting comfortable with Linux internals
+[03]  exploring cybersecurity & CTF challenges
+[04]  learning how cryptographic systems work
+[05]  turning experiments into documented projects
+
 <div align="center">
 
-**CENT EYE** · `BUILD / ANALYZE / UNDERSTAND`
+connection established.
 
-*Curiosity is the starting point. Understanding is the objective.*
+Observe carefully. Question everything. Keep building.
+
+<sub>CentEye © · 0x01 — the beginning, not the conclusion.</sub>
 
 </div>
