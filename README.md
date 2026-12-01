@@ -38,7 +38,7 @@ Engineer CentEye = {
     .environment = "Linux"
 };
 ```
-
+Undergraduate student at IIT Madras, exploring software engineering, cybersecurity and the inner workings of computer systems.
 Interested in understanding software beyond its abstractions — how programs execute, how systems interact, and how implementation details shape their behaviour.
 
 I enjoy exploring unfamiliar systems, analysing binaries, experimenting with code, and building tools along the way.
