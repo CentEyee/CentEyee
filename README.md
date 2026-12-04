@@ -75,30 +75,14 @@ To add another repo, copy a table row into the matching category, or copy a whol
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=2&section=header" width="100%" alt="">
 
 ## 🧰 &nbsp;Tech Stack
+- Programming Languages: C, Python, Java, Rust, TypeScript, Bash
+- Web Development: HTML, CSS, React, Next.js, Node.js
+- Data & Databases: NumPy, PostgreSQL
+- Reverse Engineering & Binary Analysis: Ghidra, IDA Free, GDB
+- Network & Application Security: Wireshark, Burp Suite
+- Operating Systems & Environments: Arch Linux, Kali Linux, RHEL
+- Developer Tools: Git, Docker
 
-- **Programming Languages** &nbsp;
-  ![C](https://img.shields.io/badge/C-0f172a?style=flat-square&logo=c&logoColor=22d3ee)
-  ![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=22d3ee)
-  ![Java](https://img.shields.io/badge/Java-0f172a?style=flat-square&logo=openjdk&logoColor=22d3ee)
-  ![Rust](https://img.shields.io/badge/Rust-0f172a?style=flat-square&logo=rust&logoColor=22d3ee)
-  ![Bash](https://img.shields.io/badge/Bash-0f172a?style=flat-square&logo=gnubash&logoColor=22d3ee)
-- **Web Technologies** &nbsp;
-  ![HTML](https://img.shields.io/badge/HTML-0f172a?style=flat-square&logo=html5&logoColor=22d3ee)
-  ![CSS](https://img.shields.io/badge/CSS-0f172a?style=flat-square&logo=css3&logoColor=22d3ee)
-- **Reverse Engineering &amp; Binary Analysis** &nbsp;
-  ![Ghidra](https://img.shields.io/badge/Ghidra-0f172a?style=flat-square&logoColor=22d3ee)
-  ![IDA Free](https://img.shields.io/badge/IDA%20Free-0f172a?style=flat-square&logoColor=22d3ee)
-  ![GDB](https://img.shields.io/badge/GDB-0f172a?style=flat-square&logoColor=22d3ee)
-- **Network &amp; Application Security** &nbsp;
-  ![Wireshark](https://img.shields.io/badge/Wireshark-0f172a?style=flat-square&logo=wireshark&logoColor=22d3ee)
-  ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-0f172a?style=flat-square&logoColor=22d3ee)
-- **Operating Systems &amp; Environments** &nbsp;
-  ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-0f172a?style=flat-square&logo=archlinux&logoColor=22d3ee)
-  ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-0f172a?style=flat-square&logo=kalilinux&logoColor=22d3ee)
-  ![RHEL](https://img.shields.io/badge/RHEL-0f172a?style=flat-square&logo=redhat&logoColor=22d3ee)
-- **Development &amp; Infrastructure** &nbsp;
-  ![Git](https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=22d3ee)
-  ![Docker](https://img.shields.io/badge/Docker-0f172a?style=flat-square&logo=docker&logoColor=22d3ee)
 
 <br>
 
