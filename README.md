@@ -108,10 +108,9 @@ To add another repo, copy a table row into the matching category, or copy a whol
 
 ### Hackathons
 
-- **Nebius × NVIDIA Global AI Hackathon** · YEAR
+- **Nebius × NVIDIA Global AI Hackathon** · 2026
   - Built [**Polyglot**](https://github.com/CentEyee/Polyglot), an AI-assisted C-to-Rust repository translation tool.
-  - Result: RESULT
-  - [Devpost submission](DEVPOST-LINK)
+
 
 ### Capture The Flag
 
