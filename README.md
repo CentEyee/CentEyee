@@ -74,19 +74,7 @@ To add another repo, copy a table row into the matching category, or copy a whol
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=2&section=header" width="100%" alt="">
 
-## 🧰 &nbsp;Tech Stack
-- **Programming Languages**: C, Python, Java, Rust, TypeScript, Bash
-- **Web Development**: HTML, CSS, React, Next.js, Node.js
-- **Data & Databases**: NumPy, PostgreSQL
-- **Reverse Engineering & Binary Analysis**: Ghidra, IDA Free, GDB
-- **Network & Application Security**: Wireshark, Burp Suite
-- **Operating Systems & Environments**: Arch Linux, Kali Linux, RHEL
-- **Developer Tools**: Git, Docker
 
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=2&section=header" width="100%" alt="">
 
 ## 🏆 &nbsp;Hackathons &amp; CTFs
 
@@ -107,6 +95,23 @@ To add another repo, copy a table row into the matching category, or copy a whol
 
 
 <br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=2&section=header" width="100%" alt="">
+
+
+## 🧰 &nbsp;Tech Stack
+- **Programming Languages**: C, Python, Java, Rust, TypeScript, Bash
+- **Web Development**: HTML, CSS, React, Next.js, Node.js
+- **Data & Databases**: NumPy, PostgreSQL
+- **Reverse Engineering & Binary Analysis**: Ghidra, IDA Free, GDB
+- **Network & Application Security**: Wireshark, Burp Suite
+- **Operating Systems & Environments**: Arch Linux, Kali Linux, RHEL
+- **Developer Tools**: Git, Docker
+
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=2&section=header" width="100%" alt="">
 
 <div align="center">
 
