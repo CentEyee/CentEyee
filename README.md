@@ -4,8 +4,6 @@
 
 **Software · Systems · Security**
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=22D3EE&center=true&vCenter=true&width=720&height=36&lines=Reverse+Engineering+%26+Binary+Analysis;Linux+Internals+%26+Systems+Programming;Cryptography+%26+Network+Security;Moving+into+AI+Security" alt="Typing animation"></a>
-
 <br><br>
 
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
