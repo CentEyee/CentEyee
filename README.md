@@ -1,13 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Shatakshi%20Tyagi&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20%C2%B7%20Systems%20%C2%B7%20Security&descSize=18&descAlignY=60" alt="Shatakshi Tyagi" width="100%">
+# Shatakshi Tyagi
+
+**Software · Systems · Security**
 
 <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=22D3EE&center=true&vCenter=true&width=720&height=36&lines=Reverse+Engineering+%26+Binary+Analysis;Linux+Internals+%26+Systems+Programming;Cryptography+%26+Network+Security;Moving+into+AI+Security" alt="Typing animation"></a>
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/shatakshi-tyagii/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:centeye6@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 <a href="https://github.com/CentEyee"><img src="https://img.shields.io/badge/GitHub-CentEyee-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 </div>
@@ -28,11 +30,11 @@ My work usually starts with an unfamiliar system, which I analyse, experiment wi
 
 | Domain | What I work on |
 | :-- | :-- |
-| 🤖 **AI / ML** | AI-assisted development, machine learning, LLMs |
 | 🔍 **Reverse Engineering** | Binary analysis, disassembly, program behaviour |
 | 🐧 **Systems** | Linux, operating systems, low-level programming |
 | 🛡️ **Cybersecurity** | Application security, network security |
 | 🔐 **Cryptography** | Cryptographic algorithms, number theory |
+| 🤖 **AI / ML** | AI-assisted development, machine learning, LLMs |
 | 🌐 **Networking** | Network protocols, traffic analysis |
 
 <br>
@@ -108,25 +110,26 @@ To add another repo, copy a table row into the matching category, or copy a whol
 
 ### Hackathons
 
-- **Nebius × NVIDIA Global AI Hackathon** · 2026
+- **Nebius × NVIDIA Global AI Hackathon** · YEAR
   - Built [**Polyglot**](https://github.com/CentEyee/Polyglot), an AI-assisted C-to-Rust repository translation tool.
-
+  - Result: RESULT
+  - [Devpost submission](DEVPOST-LINK)
 
 ### Capture The Flag
 
 - **Protocol Zero: Boot \| Hack \| CTF** · Nov 2026 – 2027
   - National-level cybersecurity programme by IIT Madras (CyStar) with IIITDM Kancheepuram, VIT-AP University, Shiv Nadar University Chennai and DSCI, under the ISEA project (MeitY).
   - Centred on secure communication protocols and applied cryptography: an online mini-CTF, bootcamp and hackathon, followed by an onsite attack-defence final.
-
+  - Team: TEAM NAME · Stage reached: STAGE / RESULT
+  - [Programme page](https://cystar.iitm.ac.in/events/)
 - **Thryve CTF 2026** · Qualifiers: 14 Aug 2026
   - Global online jeopardy-style CTF organised by the Thryve team from Jordan, covering Web, Forensics, Crypto, Reverse Engineering, Pwn, OSINT, Malware and more.
-    
+  - Team: TEAM NAME · Rank: RANK
+  - [CTFtime](https://ctftime.org/event/3330/) · [Write-ups](WRITEUP-LINK)
 
 <br>
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" alt="" width="100%">
 
 <sub>Understand the abstraction. Investigate the implementation.</sub>
 
