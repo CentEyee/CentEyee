@@ -28,12 +28,12 @@ My work usually starts with an unfamiliar system, which I analyse, experiment wi
 
 | Domain | What I work on |
 | :-- | :-- |
+| 🤖 **AI / ML** | AI-assisted development, machine learning, LLMs |
 | 🔍 **Reverse Engineering** | Binary analysis, disassembly, program behaviour |
 | 🐧 **Systems** | Linux, operating systems, low-level programming |
 | 🛡️ **Cybersecurity** | Application security, network security |
 | 🔐 **Cryptography** | Cryptographic algorithms, number theory |
-| 🤖 **AI / ML** | AI-assisted development, machine learning, LLMs |
-| 🌐 **Networking** | Network protocols, traffic analysis |
+
 
 <br>
 
@@ -108,22 +108,19 @@ To add another repo, copy a table row into the matching category, or copy a whol
 
 ### Hackathons
 
-- **Nebius × NVIDIA Global AI Hackathon** · YEAR
+- **Nebius × NVIDIA Global AI Hackathon** · 2026
   - Built [**Polyglot**](https://github.com/CentEyee/Polyglot), an AI-assisted C-to-Rust repository translation tool.
-  - Result: RESULT
-  - [Devpost submission](DEVPOST-LINK)
+ 
 
 ### Capture The Flag
 
 - **Protocol Zero: Boot \| Hack \| CTF** · Nov 2026 – 2027
   - National-level cybersecurity programme by IIT Madras (CyStar) with IIITDM Kancheepuram, VIT-AP University, Shiv Nadar University Chennai and DSCI, under the ISEA project (MeitY).
   - Centred on secure communication protocols and applied cryptography: an online mini-CTF, bootcamp and hackathon, followed by an onsite attack-defence final.
-  - Team: TEAM NAME · Stage reached: STAGE / RESULT
-  - [Programme page](https://cystar.iitm.ac.in/events/)
+
 - **Thryve CTF 2026** · Qualifiers: 14 Aug 2026
   - Global online jeopardy-style CTF organised by the Thryve team from Jordan, covering Web, Forensics, Crypto, Reverse Engineering, Pwn, OSINT, Malware and more.
-  - Team: TEAM NAME · Rank: RANK
-  - [CTFtime](https://ctftime.org/event/3330/) · [Write-ups](WRITEUP-LINK)
+
 
 <br>
 
