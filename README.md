@@ -89,6 +89,7 @@ To add another repo, copy a table row into the matching category, or copy a whol
 - **Protocol Zero: Boot \| Hack \| CTF** · Nov 2026 – 2027
   - National-level cybersecurity programme by IIT Madras (CyStar) with IIITDM Kancheepuram, VIT-AP University, Shiv Nadar University Chennai and DSCI, under the ISEA project (MeitY).
   - Centred on secure communication protocols and applied cryptography: an online mini-CTF, bootcamp and hackathon, followed by an onsite attack-defence final.
+  - Writeups of a few challenges solved: [**Protocol Hack**](https://github.com/CentEyee/Writeups/tree/main/Protocol%20Hack)
 
 - **Thryve CTF 2026** · Qualifiers: 14 Aug 2026
   - Global online jeopardy-style CTF organised by the Thryve team from Jordan, covering Web, Forensics, Crypto, Reverse Engineering, Pwn, OSINT, Malware and more.
