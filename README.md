@@ -31,7 +31,6 @@ My work usually starts with an unfamiliar system, which I analyse, experiment wi
 | 🤖 **AI / ML** | AI-assisted development, machine learning, LLMs |
 | 🔍 **Reverse Engineering** | Binary analysis, disassembly, program behaviour |
 | 🐧 **Systems** | Linux, operating systems, low-level programming |
-| 🛡️ **Cybersecurity** | Application security, network security |
 | 🔐 **Cryptography** | Cryptographic algorithms, number theory |
 
 
