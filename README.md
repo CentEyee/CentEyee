@@ -18,7 +18,7 @@
 
 ## 👩‍💻 &nbsp;About
 
-I'm an undergraduate student at **IIT Madras** with a strong interest in software engineering, cybersecurity and low-level systems. I like understanding software beyond its abstractions: how programs execute, how systems interact, and how implementation details shape behaviour.
+I'm an undergraduate student at **IIT Madras** with a strong interest in software AI, hardware security and low-level systems. I like understanding software beyond its abstractions: how programs execute, how systems interact, and how implementation details shape behaviour. 
 
 My work usually starts with an unfamiliar system, which I analyse, experiment with and then build tools around. I'm deepening my knowledge of AI and machine learning with the goal of working in AI security.
 
@@ -28,9 +28,9 @@ My work usually starts with an unfamiliar system, which I analyse, experiment wi
 
 | Domain | What I work on |
 | :-- | :-- |
-| 🤖 **AI / ML** | AI-assisted development, machine learning, LLMs |
-| 🔍 **Reverse Engineering** | Binary analysis, disassembly, program behaviour |
-| 🐧 **Systems** | Linux, operating systems, low-level programming |
+| 🤖 **AI / ML** |ML, LLMs, RAG based models |
+| 🔍 **Reverse Engineering** | Firmware reverse engineering, Binary analysis |
+| 🐧 **Systems** | Low-level programming and System Architecture, Microprocessors |
 | 🔐 **Cryptography** | Cryptographic algorithms, number theory |
 
 
@@ -59,6 +59,9 @@ My work usually starts with an unfamiliar system, which I analyse, experiment wi
 | [**sysdetective**](https://github.com/CentEyee/sysdetective) | A "why is this slow?" detective for Garuda/Arch Linux that gathers real-time hardware telemetry and explores system-level performance diagnostics. | ![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=22d3ee) ![Linux](https://img.shields.io/badge/Linux-0f172a?style=flat-square&logo=linux&logoColor=22d3ee) ![Telemetry](https://img.shields.io/badge/Hardware%20Telemetry-0f172a?style=flat-square) |
 | [**hack-vcd**](https://github.com/CentEyee/hack-vcd) | Converts nand2tetris Hack assembly programs into VCD waveforms you can open in GTKWave, a browser viewer, or a terminal viewer, and watch the CPU execute — clock edges, PC jumps, A/D register loads, ALU results and RAM writes — cycle by cycle. | ![Browser](https://img.shields.io/badge/Browser--Based-0f172a?style=flat-square) ![IEEE 1364](https://img.shields.io/badge/IEEE%201364%20VCD-0f172a?style=flat-square) ![Nand2Tetris](https://img.shields.io/badge/Nand2Tetris-0f172a?style=flat-square) ![Digital Logic](https://img.shields.io/badge/Digital%20Logic-0f172a?style=flat-square) |
 
+
+### 🔐 &nbsp;Cryptography
+| Carried out C-implementation of AES, CBC, SHA-256, Grain 128 AED and Multi-Value Plaintext-Checking and Full-Decryption Oracle-Based Attacks on HQC from Offline Templates.
 <!--
 To add another repo, copy a table row into the matching category, or copy a whole category block:
 
