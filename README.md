@@ -61,7 +61,7 @@ My work usually starts with an unfamiliar system, which I analyse, experiment wi
 
 
 ### 🔐 &nbsp;Cryptography
-| Carried out C-implementation of AES, CBC, SHA-256, Grain 128 AED and Multi-Value Plaintext-Checking and Full-Decryption Oracle-Based Attacks on HQC from Offline Templates.
+Carried out C-implementation of AES, CBC, SHA-256, Grain 128 AED and Multi-Value Plaintext-Checking and Full-Decryption Oracle-Based Attacks on HQC from Offline Templates.
 <!--
 To add another repo, copy a table row into the matching category, or copy a whole category block:
 
