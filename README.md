@@ -40,6 +40,12 @@ My work usually starts with an unfamiliar system, which I analyse, experiment wi
 
 ## 🗂️ &nbsp;Projects
 
+### 🛡️ &nbsp;Supply Chain Security
+
+| Repository | Summary | Tech Stack |
+| :-- | :-- | :-- |
+| [**extdiff**](https://github.com/CentEyee/extdiff) | Compares two versions of a VS Code or Chrome extension and flags newly gained capabilities, such as running programs, contacting new hosts or bundling native binaries, even when the code is minified. | ![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=22d3ee) ![Static Analysis](https://img.shields.io/badge/Static%20Analysis-0f172a?style=flat-square) ![VS Code / Chrome](https://img.shields.io/badge/VS%20Code%20%2F%20Chrome-0f172a?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0f172a?style=flat-square) |
+
 ### 🤖 &nbsp;AI &amp; Code Intelligence
 
 | Repository | Summary | Tech Stack |
